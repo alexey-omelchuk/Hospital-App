@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\EntityFramework.6.5.1\build\EntityFramework.props" Condition="Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{02364020-90AF-4DE3-9A6C-E7C0A3D973B4}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>ManteHos.GUI</RootNamespace>
+    <AssemblyName>ManteHos.GUI</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.5.1\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xaml" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="UIAutomationProvider" />
+    <Reference Include="WindowsBase" />
+    <Reference Include="WindowsFormsIntegration" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AcceptIncidentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AcceptIncidentForm.Designer.cs">
+      <DependentUpon>AcceptIncidentForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AddIncidentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddIncidentForm.Designer.cs">
+      <DependentUpon>AddIncidentForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AddPartForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddPartForm.Designer.cs">
+      <DependentUpon>AddPartForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AssignWorkFinal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AssignWorkFinal.Designer.cs">
+      <DependentUpon>AssignWorkFinal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CloseWorkFinal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CloseWorkFinal.Designer.cs">
+      <DependentUpon>CloseWorkFinal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CloseWorkOrderChooseIdForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CloseWorkOrderChooseIdForm.Designer.cs">
+      <DependentUpon>CloseWorkOrderChooseIdForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AssignWorkOrderChooseIdForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AssignWorkOrderChooseIdForm.Designer.cs">
+      <DependentUpon>AssignWorkOrderChooseIdForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AssignWorkOrderForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AssignWorkOrderForm.Designer.cs">
+      <DependentUpon>AssignWorkOrderForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CloseWorkOrderForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CloseWorkOrderForm.Designer.cs">
+      <DependentUpon>CloseWorkOrderForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Estilos.cs" />
+    <Compile Include="Estilos2.cs" />
+    <Compile Include="IncidentActionForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="IncidentActionForm.Designer.cs">
+      <DependentUpon>IncidentActionForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LoginForm.Designer.cs">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ManagePartsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ManagePartsForm.Designer.cs" />
+    <Compile Include="ManteHosFormBase.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ManteHosFormBase.Designer.cs">
+      <DependentUpon>ManteHosFormBase.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ManteHosApp.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ManteHosApp.Designer.cs">
+      <DependentUpon>ManteHosApp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RejectIncidentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RejectIncidentForm.Designer.cs">
+      <DependentUpon>RejectIncidentForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReviewIncidentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ReviewIncidentForm.Designer.cs">
+      <DependentUpon>ReviewIncidentForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="AcceptIncidentForm.resx">
+      <DependentUpon>AcceptIncidentForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AddIncidentForm.resx">
+      <DependentUpon>AddIncidentForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AddPartForm.resx">
+      <DependentUpon>AddPartForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AssignWorkFinal.resx">
+      <DependentUpon>AssignWorkFinal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CloseWorkFinal.resx">
+      <DependentUpon>CloseWorkFinal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CloseWorkOrderChooseIdForm.resx">
+      <DependentUpon>CloseWorkOrderChooseIdForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AssignWorkOrderChooseIdForm.resx">
+      <DependentUpon>AssignWorkOrderChooseIdForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AssignWorkOrderForm.resx">
+      <DependentUpon>AssignWorkOrderForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CloseWorkOrderForm.resx">
+      <DependentUpon>CloseWorkOrderForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IncidentActionForm.resx">
+      <DependentUpon>IncidentActionForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LoginForm.resx">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ManteHosApp.resx">
+      <DependentUpon>ManteHosApp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ManteHosFormBase.resx">
+      <DependentUpon>ManteHosFormBase.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="RejectIncidentForm.resx">
+      <DependentUpon>RejectIncidentForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReviewIncidentForm.resx">
+      <DependentUpon>ReviewIncidentForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\ClassLibrary\ManteHosLib.csproj">
+      <Project>{21734597-8465-4c42-ae54-ca89f095d3c6}</Project>
+      <Name>ManteHosLib</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Img\user.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Img\guest-512.png" />
+    <Content Include="Img\lock-512.png" />
+    <Content Include="Img\logo.png" />
+    <None Include="Img\logo2.png" />
+    <Content Include="Img\ManteHosApp\close %281%29.png" />
+    <Content Include="Img\ManteHosApp\cross.png" />
+    <Content Include="Img\ManteHosApp\delete.png" />
+    <Content Include="Img\ManteHosApp\employee.png" />
+    <Content Include="Img\ManteHosApp\icon_login.png" />
+    <Content Include="Img\ManteHosApp\Incidencias\informacion.png" />
+    <Content Include="Img\ManteHosApp\Incidencias\revision.png" />
+    <Content Include="Img\ManteHosApp\incident.png" />
+    <Content Include="Img\ManteHosApp\Login\login %281%29.png" />
+    <Content Include="Img\ManteHosApp\Login\logout.png" />
+    <Content Include="Img\ManteHosApp\minimize %281%29.png" />
+    <Content Include="Img\ManteHosApp\minimize.png" />
+    <Content Include="Img\ManteHosApp\ModoOscuroClaro\dark-mode.png" />
+    <Content Include="Img\ManteHosApp\ModoOscuroClaro\day-mode.png" />
+    <Content Include="Img\ManteHosApp\Ordenes_Trabajo\assignment.png" />
+    <Content Include="Img\ManteHosApp\Ordenes_Trabajo\close.png" />
+    <Content Include="Img\ManteHosApp\order.png" />
+    <Content Include="Img\ManteHosApp\paint.png" />
+    <Content Include="Img\user2.png" />
+    <Content Include="Img\x.ico" />
+    <Content Include="Img\x.png" />
+    <Content Include="Img\x2.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Este proyecto hace referencia a los paquetes NuGet que faltan en este equipo. Use la restauración de paquetes NuGet para descargarlos. Para obtener más información, consulte http://go.microsoft.com/fwlink/?LinkID=322105. El archivo que falta es {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.5.1\build\EntityFramework.props'))" />
+    <Error Condition="!Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.5.1\build\EntityFramework.targets'))" />
+  </Target>
+  <Import Project="..\packages\EntityFramework.6.5.1\build\EntityFramework.targets" Condition="Exists('..\packages\EntityFramework.6.5.1\build\EntityFramework.targets')" />
+</Project>
